@@ -3654,6 +3654,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [fynk](https://fynk.com/en/integrations/mcp-server/) `https://app.fynk.com/mcp`
   [![fynk MCP connector](https://glama.ai/mcp/connectors/com.fynk.app/fynk-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.fynk.app/fynk-mcp)
   🔐 - Manage contracts end to end: find and analyze them, draft or upload new ones, add signatories and send for e-signature.
+- [GenieAI](https://www.genieai.co/integrations) `https://legalmcp.app.genieai.co/mcp`
+  [![GenieAI MCP connector](https://glama.ai/mcp/connectors/co.genieai/legal-workflows/badges/score.svg)](https://glama.ai/mcp/connectors/co.genieai/legal-workflows)
+  🔐 - Draft, review, redline and negotiate contracts in Word to your playbooks, with cited legal research.
 - [GleanMark](https://gleanmark.com/integrations) `https://gleanmark.com/mcp`
   [![GleanMark MCP connector](https://glama.ai/mcp/connectors/com.gleanmark/trademark-search/badges/score.svg)](https://glama.ai/mcp/connectors/com.gleanmark/trademark-search)
   🔓 - Search 14M USPTO trademark records, mark status and history, Office Actions and TTAB cases; OAuth for your portfolios.
